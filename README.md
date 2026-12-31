@@ -2,7 +2,11 @@
 
 Split a restaurant bill from a photo. You upload a receipt, it reads the items and prices, and you assign each item to a person in chat to see who owes what.
 
-This is a prototype. There is no screenshot in this repo yet.
+![Splitify showing a parsed receipt and a per-person split](docs/screenshot.png)
+
+_Screenshot uses made-up sample data._
+
+This is a prototype.
 
 ## The problem
 
@@ -19,7 +23,7 @@ Splitting a bill by hand is slow and error-prone: you type items into a calculat
 
 - **Photo in, structured data out.** The receipt is parsed into a fixed JSON shape, so the rest of the app works with clean data instead of free text.
 - **Assign by chat.** You split the bill in plain language instead of tapping through a grid.
-- **Fair tax and tip.** Tax and tip are divided across each person's items, not split evenly regardless of what they ordered.
+- **Fair tax and tip.** Tax and tip are split in proportion to each person's share of the subtotal, so you pay tax and tip on what you actually ordered, not an even split.
 
 ## Run it locally
 
